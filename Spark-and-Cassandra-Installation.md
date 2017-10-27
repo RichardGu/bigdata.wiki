@@ -4,23 +4,23 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
 
 ## Install Cassandra Cluster on Ubuntu 16.04
 
-`sudo service cassandra stop`<br />
+`sudo service cassandra stop`<br/>
 `sudo rm -rf /var/lib/cassandra/data/system/*`
 
 ### Update cassandra.yaml
 
-`sudo nano /etc/cassandra/cassandra.yaml`
-`. . .`
-`cluster_name: 'CassandraDOCluster'`
-`. . .`
-`seed_provider:`
-  `- class_name: org.apache.cassandra.locator.SimpleSeedProvider`
-    `parameters:`
-         `- seeds: "your_server_ip,your_server_ip_2,...your_server_ip_n"`
-`. . .`
-`listen_address: your_server_ip`
-`. . .`
-`rpc_address: your_server_ip`
-`. . .`
-`endpoint_snitch: GossipingPropertyFileSnitch`
-`. . .`
+`sudo nano /etc/cassandra/cassandra.yaml`<br/>
+`. . .`<br/>
+`cluster_name: 'CassandraDOCluster'`<br/>
+`. . .`<br/>
+`seed_provider:`<br/>
+  `- class_name: org.apache.cassandra.locator.SimpleSeedProvider`<br/>
+    `parameters:`<br/>
+         `- seeds: "your_server_ip,your_server_ip_2,...your_server_ip_n"`<br/>
+`. . .`<br/>
+`listen_address: your_server_ip`<br/>
+`. . .`<br/>
+`rpc_address: your_server_ip`<br/>
+`. . .`<br/>
+`endpoint_snitch: GossipingPropertyFileSnitch`<br/>
+`. . .`<br/>
