@@ -27,3 +27,5 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
 
 ### Restart Server
 `sudo service cassandra restart` or `sudo cassandra -f` 
+
+Here is a good [reference](https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04) from Digital Ocean.
