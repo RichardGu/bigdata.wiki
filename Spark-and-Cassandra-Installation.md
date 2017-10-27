@@ -24,3 +24,6 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
   - `class_name: org.apache.cassandra.locator.SimpleSeedProvider`<br/>
     `parameters:`<br/>
          - `seeds: "your_server_ip,your_server_ip_2,...your_server_ip_n"`<br/>
+
+### Restart Server
+`sudo service cassandra restart` or `sudo cassandra -f` 
