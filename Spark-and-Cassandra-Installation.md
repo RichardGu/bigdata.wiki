@@ -8,8 +8,8 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
 `sudo rm -rf /var/lib/cassandra/data/system/*`
 
 ### Update cassandra.yaml
-`sudo nano /etc/cassandra/cassandra.yaml`
 
+`sudo nano /etc/cassandra/cassandra.yaml`
 `. . .`
 `cluster_name: 'CassandraDOCluster'`
 `. . .`
