@@ -4,7 +4,7 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
 
 ## Install Cassandra Cluster on Ubuntu 16.04
 
-`sudo service cassandra stop`
+`sudo service cassandra stop`<br />
 `sudo rm -rf /var/lib/cassandra/data/system/*`
 
 ### Update cassandra.yaml
