@@ -1,0 +1,1 @@
+[This link has information on installing PySpark with Jupyter.](http://www.bogotobogo.com/Hadoop/BigData_hadoop_Apache_Spark_PySpark.php)
