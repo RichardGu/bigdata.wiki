@@ -13,14 +13,14 @@ The current installation is on 192.168.1.103. This is the [job status link.](htt
 `. . .`<br/>
 `cluster_name: 'CassandraDOCluster'`<br/>
 `. . .`<br/>
-`seed_provider:`<br/>
-  - `class_name: org.apache.cassandra.locator.SimpleSeedProvider`<br/>
-    `parameters:`<br/>
-         - `seeds: "your_server_ip,your_server_ip_2,...your_server_ip_n"`<br/>
-`. . .`<br/>
 `listen_address: your_server_ip`<br/>
 `. . .`<br/>
 `rpc_address: your_server_ip`<br/>
 `. . .`<br/>
 `endpoint_snitch: GossipingPropertyFileSnitch`<br/>
 `. . .`<br/>
+
+`seed_provider:`<br/>
+  - `class_name: org.apache.cassandra.locator.SimpleSeedProvider`<br/>
+    `parameters:`<br/>
+         - `seeds: "your_server_ip,your_server_ip_2,...your_server_ip_n"`<br/>
