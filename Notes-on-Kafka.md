@@ -29,5 +29,5 @@ Test sink-connect:<br/>
 `{"id": 1, "created": "2016-05-06 13:53:00", "product": "OP-DAX-P-20150201-95.7", "price": 94.2, "qty":100}`<br/>
 `{"id": 2, "created": "2016-05-06 13:54:00", "product": "OP-DAX-C-20150201-100", "price": 99.5, "qty":100}`<br/>
 
-Check the logs:
+Check the logs: <br/>
 `bin/confluent log connect -f`
