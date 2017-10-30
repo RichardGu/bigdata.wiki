@@ -28,3 +28,6 @@ Test sink-connect:<br/>
 `./bin/kafka-avro-console-producer --broker-list localhost:9092 --topic orders-topic2 --property value.schema='{"type":"record","name":"myrecord","fields":[{"name":"id","type":"int"},{"name":"created","type":"string"},{"name":"product","type":"string"},{"name":"price","type":"double"}, {"name":"qty", "type":"int"}]}'`<br/>
 `{"id": 1, "created": "2016-05-06 13:53:00", "product": "OP-DAX-P-20150201-95.7", "price": 94.2, "qty":100}`<br/>
 `{"id": 2, "created": "2016-05-06 13:54:00", "product": "OP-DAX-C-20150201-100", "price": 99.5, "qty":100}`<br/>
+
+Check the logs:
+`bin/confluent log connect -f`
