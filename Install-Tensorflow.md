@@ -50,50 +50,50 @@ Here is reference for python 2.7
 1. `sudo modprobe nvidia`
 1. `nvidia-smi`
 
-`# install Anaconda for current user`
-`mkdir downloads`
-`cd downloads`
-`wget "https://repo.continuum.io/archive/Anaconda2-4.2.0-Linux-x86_64.sh" -O "Anaconda2-4.2.0-Linux-x86_64.sh"`
-`bash "Anaconda2-4.2.0-Linux-x86_64.sh" -b`
+1. `# install Anaconda for current user`
+1. `mkdir downloads`
+1. `cd downloads`
+1. `wget "https://repo.continuum.io/archive/Anaconda2-4.2.0-Linux-x86_64.sh" -O "Anaconda2-4.2.0-Linux-x86_64.sh"`
+1. `bash "Anaconda2-4.2.0-Linux-x86_64.sh" -b`
 
-`echo "export PATH=\"$HOME/anaconda2/bin:\$PATH\"" >> ~/.bashrc`
-`export PATH="$HOME/anaconda2/bin:$PATH"`
+1. `echo "export PATH=\"$HOME/anaconda2/bin:\$PATH\"" >> ~/.bashrc`
+1. `export PATH="$HOME/anaconda2/bin:$PATH"`
 
-`conda install -y bcolz`
-`conda upgrade -y --all`
+1. `conda install -y bcolz`
+1. `conda upgrade -y --all`
 
-`# install and configure theano`
-`pip install theano`
-`echo "[global]`
-`device = gpu`
-`floatX = float32`
-`[cuda]`
-`root = /usr/local/cuda" > ~/.theanorc`
+1. `# install and configure theano`
+1. `pip install theano`
+1. `echo "[global]`
+1. `device = gpu`
+1. `floatX = float32`
+1. `[cuda]`
+1. `root = /usr/local/cuda" > ~/.theanorc`
 
-`# install and configure keras`
-`pip install keras==1.2.2`
+1. `# install and configure keras`
+1. `pip install keras==1.2.2`
 
-`mkdir ~/.keras`
+1. `mkdir ~/.keras`
 
-`echo '{`
-    `"image_dim_ordering": "th",`
-    `"epsilon": 1e-07,`
-    `"floatx": "float32",`
-    `"backend": "theano"`
-`}' > ~/.keras/keras.json`
+1. `echo '{`
+1.     `"image_dim_ordering": "th",`
+1.     `"epsilon": 1e-07,`
+1.     `"floatx": "float32",`
+1.     `"backend": "theano"`
+1. `}' > ~/.keras/keras.json`
 
-`# install cudnn libraries`
-`wget "http://files.fast.ai/files/cudnn.tgz" -O "cudnn.tgz"`
-`tar -zxf cudnn.tgz`
-`cd cuda`
-`sudo cp lib64/* /usr/local/cuda/lib64/`
-`sudo cp include/* /usr/local/cuda/include/`
+1. `# install cudnn libraries`
+1. `wget "http://files.fast.ai/files/cudnn.tgz" -O "cudnn.tgz"`
+1. `tar -zxf cudnn.tgz`
+1. `cd cuda`
+1. `sudo cp lib64/* /usr/local/cuda/lib64/`
+1. `sudo cp include/* /usr/local/cuda/include/`
 
-`# clone the fast.ai course repo and prompt to start notebook`
-`cd ~`
+1. `# clone the fast.ai course repo and prompt to start notebook`
+1. `cd ~`
 
-`git clone https://github.com/fastai/courses.git`
-`echo "\"jupyter notebook\" will start Jupyter on port 8888"`
-`echo "If you get an error instead, try restarting your session so your $PATH is updated"`
+1. `git clone https://github.com/fastai/courses.git`
+1. `echo "\"jupyter notebook\" will start Jupyter on port 8888"`
+1. `echo "If you get an error instead, try restarting your session so your $PATH is updated"`
 
 
