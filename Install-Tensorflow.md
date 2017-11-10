@@ -69,10 +69,10 @@ Here is reference for python 2.7
 1. `pip install keras==1.2.2`
 1. `mkdir ~/.keras`
 1. `echo '{`
-1.     `"image_dim_ordering": "th",`
-1.     `"epsilon": 1e-07,`
-1.     `"floatx": "float32",`
-1.     `"backend": "theano"`
+1.  - `"image_dim_ordering": "th",`
+1.  - `"epsilon": 1e-07,`
+1.  - `"floatx": "float32",`
+1.  - `"backend": "theano"`
 1. `}' > ~/.keras/keras.json`
 1. `# install cudnn libraries`
 1. `wget "http://files.fast.ai/files/cudnn.tgz" -O "cudnn.tgz"`
