@@ -20,34 +20,52 @@ https://developer.nvidia.com/rdp/cudnn-download
 
 `# install cuDNN v6.0`
 `CUDNN_TAR_FILE="cudnn-8.0-linux-x64-v6.0.tgz"`
+
 `wget http://developer.download.nvidia.com/compute/redist/cudnn/v6.0/${CUDNN_TAR_FILE}`
+
 `tar -xzvf ${CUDNN_TAR_FILE}`
+
 `sudo cp -P cuda/include/cudnn.h /usr/local/cuda-8.0/include`
+
 `sudo cp -P cuda/lib64/libcudnn* /usr/local/cuda-8.0/lib64/`
+
 `sudo chmod a+r /usr/local/cuda-8.0/lib64/libcudnn*`
 
 `# set environment variables`
+
 `export PATH=/usr/local/cuda-8.0/bin${PATH:+:${PATH}}`
+
 `export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64\${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}`
+
 
 3. Install Anaconda3
 
 Here is reference for python 2.7
+
 `# This script is designed to work with ubuntu 16.04 LTS`
 
 `# ensure system is updated and has basic build tools`
+
 `sudo apt-get update`
+
 `sudo apt-get --assume-yes upgrade`
+
 `sudo apt-get --assume-yes install tmux build-essential gcc g++ make binutils`
+
 `sudo apt-get --assume-yes install software-properties-common`
 
 `# download and install GPU drivers`
+
 `wget "http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_8.0.44-1_amd64.deb" -O "cuda-repo-ubuntu1604_8.0.44-1_amd64.deb"`
 
 `sudo dpkg -i cuda-repo-ubuntu1604_8.0.44-1_amd64.deb`
+
 `sudo apt-get update`
+
 `sudo apt-get -y install cuda`
+
 `sudo modprobe nvidia`
+
 `nvidia-smi`
 
 `# install Anaconda for current user`
