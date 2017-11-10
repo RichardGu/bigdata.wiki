@@ -1,11 +1,11 @@
-1. Install cuda-8
+## Install cuda-8
 Download from: https://developer.nvidia.com/cuda-80-ga2-download-archive<br>
 
 Install accordingly and set PATH & LD_LIBRARY_PATH<br>
 
-`export PATH=/usr/local/cuda-8.0/bin:$PATH`
+```export PATH=/usr/local/cuda-8.0/bin:$PATH```
 
-`export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH`
+```export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH```
 
 
 2. Install cudnn-6
