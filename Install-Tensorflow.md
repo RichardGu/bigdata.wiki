@@ -1,4 +1,4 @@
-## Install cuda-8
+### Install cuda-8
 Download from: https://developer.nvidia.com/cuda-80-ga2-download-archive<br>
 
 Install accordingly and set PATH & LD_LIBRARY_PATH<br>
@@ -7,7 +7,7 @@ Install accordingly and set PATH & LD_LIBRARY_PATH<br>
 2. `export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH`
 
 
-## Install cudnn-6
+### Install cudnn-6
 https://developer.nvidia.com/rdp/cudnn-download  
 
 (nvidia acct: richard.gu@cssinco.com/----0000)
@@ -32,8 +32,7 @@ https://developer.nvidia.com/rdp/cudnn-download
 18. `export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64\${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}`
 
 
-## Install Anaconda3
-
+### Install Anaconda3
 Here is reference for python 2.7
 
 1. `# This script is designed to work with ubuntu 16.04 LTS`
